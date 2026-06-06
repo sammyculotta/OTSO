@@ -38,9 +38,9 @@ Vx = -500.0 #[km/s] (value should be negative)
 Vy = 0.0 #[km/s]
 Vz = 0.0 #[km/s]
 By = 5 #[nT]
-Bz = 5 #[nT]
+Bz = -5 #[nT]
 Density = 1.0 #[cm^-2]
-Pdyn = 1.0 #[nPa]
+Pdyn = 0 #[nPa] #not sure what this is? not in original user manual
 Dst = 0 #[nT]
 
 # G1 and G2 are only needed for TSY01 use (use external TSY01_Constants tool to calculate them)
@@ -62,7 +62,7 @@ W6 = 0
 # IOPT is picked depending on the Kp index at the time picked
 # Take IOPT = kp + 1
 # Exception if Kp>=6 IOPT = 7
-IOPT = 2
+IOPT = 5
 ###############################################################################################################
 # Choose the atomic number of the particle you want to test e.g 0 = electron, 1 = proton, 2 = helium
 # Choose if you want to reverse the charge 0 = particle, 1 = anti-particle
@@ -70,10 +70,10 @@ AtomicNum = 1
 AntiCheck = 1
 ################################################################################################################
 # Enter date information (currently available time range 1900-2025)
-Year = 2024
-Month = 1
-Day = 1
-Hour = 12
+Year = 2006
+Month = 12
+Day = 13
+Hour = 3
 Minute = 0
 Second = 0
 ###############################################################################################################
@@ -90,7 +90,7 @@ IntModel = 1
 # Pick the start and end rigidity for the computation, as well as the step
 StartRigidity = 20 #[GV]
 EndRigidity = 0 #[GV]
-RigidityStep = 0.01 #[GV]
+RigidityStep = 0.001 #[GV]
 ###############################################################################################################
 # Rigidity Scan (will quickly scan the rigidity range for an estimate of the effective cutoff, then will
 # start the main computation around the estimated effective cutoff)
@@ -103,7 +103,7 @@ CoordinateSystem  = "GEO"
 ###############################################################################################################
 # Pick the maximum percentage of the particle's gyrofrequency that can be used as the max time step in the
 # computation
-MaxStepPercent = 10 #[%]
+MaxStepPercent = 15 #[%]
 ###############################################################################################################
 # Choose model magnetopause
 # 0 = 25Re Sphere, 1 = Aberrated Formisano, 2 = Sibeck, 3 = Kobel

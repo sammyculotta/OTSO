@@ -36,7 +36,7 @@ Vx = -500.0 #[km/s] (value should be negative)
 Vy = 0.0 #[km/s]
 Vz = 0.0 #[km/s]
 By = 5 #[nT]
-Bz = 5 #[nT]
+Bz = -5 #[nT]
 Density = 1.0 #[cm^-2]
 Pdyn = 1.0 #[nPa]
 Dst = 0 #[nT]
@@ -60,7 +60,7 @@ W6 = 0
 # IOPT is picked depending on the Kp index at the time picked
 # Take IOPT = kp + 1
 # Exception if Kp>=6 IOPT = 7
-IOPT = 2
+IOPT = 5
 ###############################################################################################################
 # Choose the atomic number of the particle you want to test e.g 0 = electron, 1 = proton, 2 = helium
 # Choose if you want to reverse the charge 0 = particle, 1 = anti-particle
@@ -68,10 +68,10 @@ AtomicNum = 1
 AntiCheck = 1
 ################################################################################################################
 # Enter date information (currently available time range 1900-2025)
-Year = 2024
-Month = 1
-Day = 1
-Hour = 12
+Year = 2006
+Month = 12
+Day = 13
+Hour = 3
 Minute = 0
 Second = 0
 ###############################################################################################################
@@ -88,7 +88,7 @@ IntModel = 1
 # Pick the start and end rigidity for the computation, as well as the step in GV
 StartRigidity = 20 #[GV]
 EndRigidity = 0 #[GV]
-RigidityStep = 0.01 #[GV]
+RigidityStep = 0.001 #[GV]
 ###############################################################################################################
 # Pick the coordinate system desired for the output
 # GDZ, GEO, GSM, GSE, SM, GEI, MAG, SPH (GEO in spherical), RLL 
@@ -96,14 +96,14 @@ CoordinateSystem  = "GEO"
 ###############################################################################################################
 # Pick the maximum percentage of the particle's gyrofrequency that can be used as the max time step in the
 # computation
-MaxStepPercent = 10 #[%]
+MaxStepPercent = 15 #[%]
 ###############################################################################################################
 # Choose model magnetopause
 # 0 = 25Re Sphere, 1 = Aberrated Formisano, 2 = Sibeck, 3 = Kobel
 Magnetopause = 3
 ###############################################################################################################
 # Choose the name of the folder that output files will be sent to. Folder created in the current directory
-FolderName = "Example Cone Folder"
+FolderName = "Oulu Test"
 FileName = "_Cone"
 ###############################################################################################################
 # Select the number of cores for multicore processing

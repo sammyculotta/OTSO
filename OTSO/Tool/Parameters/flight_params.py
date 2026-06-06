@@ -29,7 +29,7 @@ IntModel = 3
 # Pick the start and end rigidity for the computation, as well as the step
 StartRigidity = 20 #[GV]
 EndRigidity = 0 #[GV]
-RigidityStep = 0.1 #[GV]
+RigidityStep = 0.001 #[GV]
 ###############################################################################################################
 # Rigidity Scan (will quickly scan the rigidity range for an estimate of the effective cutoff, then will
 # start the main computation around the estimated effective cutoff)
@@ -42,7 +42,7 @@ CoordinateSystem  = "GEO"
 ###############################################################################################################
 # Pick the maximum percentage of the particle's gyrofrequency that can be used as the max time step in the
 # computation
-MaxStepPercent = 10 #[%]
+MaxStepPercent = 15 #[%]
 ###############################################################################################################
 # Choose model magnetopause
 # 0 = 25Re Sphere, 1 = Aberrated Formisano, 2 = Sibeck, 3 = Kobel

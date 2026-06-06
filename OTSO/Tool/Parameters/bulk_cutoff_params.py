@@ -54,7 +54,7 @@ CoordinateSystem  = "GEO"
 ###############################################################################################################
 # Pick the maximum percentage of the particle's gyrofrequency that can be used as the max time step in the
 # computation
-MaxStepPercent = 10 #[%]
+MaxStepPercent = 15 #[%]
 ###############################################################################################################
 # Choose model magnetopause
 # 0 = 25Re Sphere, 1 = Aberrated Formisano, 2 = Sibeck, 3 = Kobel

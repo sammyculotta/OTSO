@@ -1,0 +1,66 @@
+Date of OTSO computation: 2026-06-01
+Total computation time: 1.535 seconds
+
+Output Coordinate System:
+GEO
+Integration Method:
+4th Order Runge-Kutta Method
+
+Input Variables:
+
+Custom or Live Data: User Inputted Space Weather Data Used 
+
+Simulation Date: 01/01/2024, 12:00:00
+
+Max Time Step [% of gyrofrequency]: 10.0
+
+Minimum Altitude: 20
+Max Distance: 100
+Max Time: 0
+
+Start Altitude = 20.0km 
+Zenith = 30
+Azimuth = 270
+
+IOPT = 2
+
+Solar Wind Speed [km/s]:
+Vx = -500.0
+Vy = 0.0
+Vz = 0.0
+
+IMF [nT]:
+By = 5.0
+Bz = 5.0
+
+Density = 1.0 cm^-2
+Pdyn = 1.0 nPa
+
+Dst = 0.0 nT
+
+G1 = 0.0
+G2 = 0.0
+G3 = 0.0
+
+W1 = 0.0
+W2 = 0.0
+W3 = 0.0
+W4 = 0.0
+W5 = 0.0
+W6 = 0.0
+
+Atomic Number = 1
+
+Particle Type = anti-particle
+
+Magnetic Field Models:
+Internal Model = IGRF
+External Model = Tsyganenko 89
+
+Magnetopause Model = Kobel Model
+
+Rigidity
+R = 5 [GV]
+
+Stations:
+Oulu, Latitude: 65.05, Longitude: 25.47

@@ -34,9 +34,9 @@ ax.set_zlabel("Z")
 
 plt.gca().set_aspect('auto', adjustable='box')
 
-plt.xlim(-10000, 10000)
-plt.ylim(-10000, 10000)
-ax.set_zlim(-10000, 10000)
+plt.xlim(-30000, 30000)
+plt.ylim(-30000, 30000)
+ax.set_zlim(-30000, 30000)
 
 ax.plot(X, Y, Z, color = 'black')
 
